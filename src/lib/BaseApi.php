@@ -4,7 +4,7 @@ namespace iboxs\risk\lib;
 use iboxs\basicapi\IBoxsApi;
 
 class BaseApi{
-    protected $userID;
+    protected string $userID='0';
 
     protected $action='';
 
