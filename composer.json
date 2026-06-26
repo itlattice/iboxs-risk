@@ -14,8 +14,8 @@
         "ext-mbstring": "*",
         "ext-json": "*",
         "ext-curl": "*",
-        "iboxs/basic": "^1.1",
-        "iboxs/basicapi": "^1.0"
+        "iboxs/basic": "*",
+        "iboxs/basicapi": "*"
     },
     "autoload": {
         "psr-4": {
