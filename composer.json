@@ -1,0 +1,25 @@
+{
+    "name": "iboxs/risk",
+    "description": "懒猿风控系统接口SDK",
+    "type": "1",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "zqu",
+            "email": "zqu1016@qq.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.0",
+        "ext-mbstring": "*",
+        "ext-json": "*",
+        "ext-curl": "*",
+        "iboxs/basic": "^1.1",
+        "iboxs/basicapi": "^1.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "iboxs\\risk\\": "src/"
+        }
+    }
+}
