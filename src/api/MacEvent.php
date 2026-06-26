@@ -29,6 +29,9 @@ class MacEvent extends BaseApi
             'mac_info'=>$this->macInfo,
             'count'=>$this->count
         ];
+        if($this->userID=='0'){
+            unset($data['cuid']);
+        }
         return array_filter($data,function ($value) {
             return !Basic::isEmpty($value);
         });
